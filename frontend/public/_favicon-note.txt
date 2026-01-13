@@ -1,0 +1,8 @@
+Note: favicon.ico should be a proper .ico file
+For now, the app will work without it (just a console warning)
+
+To create a proper favicon:
+1. Use an online tool like favicon.io
+2. Upload a logo image
+3. Download the generated favicon.ico
+4. Place it in this public/ directory
